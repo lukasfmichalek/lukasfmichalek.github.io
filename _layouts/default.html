@@ -10,7 +10,27 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ '/assets/css/main_plum_palette.css' | relative_url }}">
-</head>
+{% if page.url == "/" %}<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Lukas Michalek",
+  "alternateName": ["Lukas F. Michalek", "Lukas Felix Michalek"],
+  "url": "https://lukasfmichalek.github.io/",
+  "image": "https://lukasfmichalek.github.io/assets/images/LFM-Headshot.jpg",
+  "jobTitle": "Research Scientist",
+  "affiliation": {"@type": "Organization", "name": "Stanford University"},
+  "sameAs": [
+    "https://scholar.google.com/citations?user=Bzq4YZ0AAAAJ",
+    "https://orcid.org/0000-0002-2257-5038",
+    "https://nanolabs.stanford.edu/people/lukas-michalek",
+    "https://www.linkedin.com/in/lukas-michalek-89a692157/",
+    "https://www.scilove.app/author/0000-0002-2257-5038",
+    "https://github.com/lukasfmichalek"
+  ]
+}
+</script>
+{% endif %}</head>
 <body>
 {% include site-nav.html %}
 <main>
