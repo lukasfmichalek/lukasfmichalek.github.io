@@ -2,7 +2,7 @@
 # last or corresponding author come first; second-author papers follow them. Keep in sync with the ORCID export.
 # roles: first | co-first | last | corresponding ; selected: true shows it on the homepage
 - year: 2026
-  title: Coupling Nanoscale Viscoelastic Measurements and Infrared Heating of Polymers with AFM-IR
+  title: Spatially-Resolved Viscoelastic Response with AFM-IR
   url: https://doi.org/10.26434/chemrxiv.15000735/v4
   authors: C.Y.J. Lim, J.J. Schwartz, B. Pittenger, Y. Shi, Y. Tomo, P. De Wolf, A. Centrone, Z. Bao, L. Michalek
   venue: ChemRxiv
