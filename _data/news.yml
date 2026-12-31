@@ -1,6 +1,6 @@
 # Newest first. "when" is free text shown in the date column.
 - when: Dec 2026
-  text: A new QCM-D Omni has arrived at nano@Stanford and is being set up for users.
+  text: A new QCM-D Omni has arrived at nano@Stanford and will be onboarded for users in early January.
 - when: Dec 2026
   text: 'Invited talk at the MRS Fall Meeting in Boston: Towards Quantitative Nanoscale Thermomechanical Analysis of Heterogeneous Polymers by IR-Heated AFM.'
 - when: Oct 2026
